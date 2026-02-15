@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSP Runtime Security Demo</title>
+</head>
+<body>
+
+    <h2>🛡️ Runtime Script Detection & Prevention</h2>
+
+    <p>
+        This page contains a simulated malicious script.<br>
+        If CSP works correctly, the script will be <b>detected and blocked</b>.
+    </p>
+
+    <!-- 🔴 SIMULATED XSS ATTACK -->
+    <script>
+        alert("Hacked! This should NOT run");
+    </script>
+
+    <p>
+        ✔ If no alert appears, the attack was prevented successfully.
+    </p>
+
+</body>
+</html>
